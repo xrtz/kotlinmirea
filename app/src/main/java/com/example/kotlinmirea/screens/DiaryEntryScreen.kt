@@ -35,7 +35,7 @@ fun DiaryEntryScreen(
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text(if (isEditing) "Редактировать" else "Новая запись") },
+                title = { Text(if (isEditing) "Редактровать" else "Новая запись") },
                 navigationIcon = {
                     IconButton(onClick = onBack) {
                         Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Назад")
